@@ -1,0 +1,5 @@
+slack_sdk>=3.26.1
+openai>=1.14.3
+faiss-cpu
+numpy
+python-dotenv

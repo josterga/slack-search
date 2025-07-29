@@ -1,0 +1,10 @@
+setup.py
+slack_search/__init__.py
+slack_search/config.py
+slack_search/searcher.py
+slack_search/utils.py
+slack_search.egg-info/PKG-INFO
+slack_search.egg-info/SOURCES.txt
+slack_search.egg-info/dependency_links.txt
+slack_search.egg-info/requires.txt
+slack_search.egg-info/top_level.txt
