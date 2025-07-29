@@ -1,0 +1,4 @@
+slack_sdk>=3.26.1
+faiss-cpu
+numpy
+python-dotenv
