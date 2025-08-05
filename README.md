@@ -1,4 +1,4 @@
-# 6. `slack-search` — Slack Message Search
+# 6. `slack_search` — Slack Message Search
 
 Requires: Slack API Key
 
